@@ -1,0 +1,14 @@
+# GPU-compatible torch/torchvision required; tested with torch 2.2.1+cu121.
+torch>=2.2,<3
+torchvision>=0.17,<1
+numpy>=1.26,<2
+matplotlib>=3.8,<4
+scipy>=1.11,<2
+pandas>=2.1,<3
+pyarrow>=14
+pillow>=10
+click>=8
+psutil>=5
+requests>=2
+tqdm>=4
+setuptools>=69
