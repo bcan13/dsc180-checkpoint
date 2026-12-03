@@ -7,3 +7,13 @@ downloads/
 artifacts/
 tmp/
 dsc180-d32-mnist-guidance-lab/*.pt
+quarter1_dsmlp.zip
+na_rfm_results.zip
+quarter1_final_submission.zip
+report/*.aux
+report/*.fdb_latexmk
+report/*.fls
+report/*.log
+report/*.out
+report/*.synctex.gz
+report/final_report_source.zip

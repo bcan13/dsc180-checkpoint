@@ -1,0 +1,257 @@
+{
+  "config": {
+    "fit_per_class": 100,
+    "fit_seed": 123,
+    "block": "d3",
+    "pca_rank": 64,
+    "learn_ratio": 0.2,
+    "rfm_iterations": 3,
+    "top_k": 3,
+    "reg": 0.001,
+    "bandwidth": 1.0
+  },
+  "fitting": {
+    "0": {
+      "history": [
+        {
+          "iteration": 1,
+          "validation_mse": 0.1736869331683976,
+          "validation_balanced_accuracy": 0.9500000000000001
+        },
+        {
+          "iteration": 2,
+          "validation_mse": 0.8356756117169081,
+          "validation_balanced_accuracy": 0.9750000000000001
+        },
+        {
+          "iteration": 3,
+          "validation_mse": 0.7596754803550582,
+          "validation_balanced_accuracy": 0.9750000000000001
+        }
+      ],
+      "selected_iteration": 1,
+      "n_train": 160,
+      "n_validation": 40,
+      "metric_normalization": "trace equals activation dimension",
+      "activation_normalization": "training mean and scalar mean L2 norm"
+    },
+    "1": {
+      "history": [
+        {
+          "iteration": 1,
+          "validation_mse": 0.0733014196613525,
+          "validation_balanced_accuracy": 1.0
+        },
+        {
+          "iteration": 2,
+          "validation_mse": 0.7286672681939799,
+          "validation_balanced_accuracy": 1.0
+        },
+        {
+          "iteration": 3,
+          "validation_mse": 0.749413105700182,
+          "validation_balanced_accuracy": 1.0
+        }
+      ],
+      "selected_iteration": 1,
+      "n_train": 160,
+      "n_validation": 40,
+      "metric_normalization": "trace equals activation dimension",
+      "activation_normalization": "training mean and scalar mean L2 norm"
+    },
+    "2": {
+      "history": [
+        {
+          "iteration": 1,
+          "validation_mse": 0.2459644903146665,
+          "validation_balanced_accuracy": 0.9
+        },
+        {
+          "iteration": 2,
+          "validation_mse": 0.9192631207878569,
+          "validation_balanced_accuracy": 0.925
+        },
+        {
+          "iteration": 3,
+          "validation_mse": 0.8433024872241388,
+          "validation_balanced_accuracy": 0.925
+        }
+      ],
+      "selected_iteration": 1,
+      "n_train": 160,
+      "n_validation": 40,
+      "metric_normalization": "trace equals activation dimension",
+      "activation_normalization": "training mean and scalar mean L2 norm"
+    },
+    "3": {
+      "history": [
+        {
+          "iteration": 1,
+          "validation_mse": 0.3051621031112946,
+          "validation_balanced_accuracy": 0.875
+        },
+        {
+          "iteration": 2,
+          "validation_mse": 0.8649535703918393,
+          "validation_balanced_accuracy": 0.875
+        },
+        {
+          "iteration": 3,
+          "validation_mse": 0.8762760799560427,
+          "validation_balanced_accuracy": 0.875
+        }
+      ],
+      "selected_iteration": 1,
+      "n_train": 160,
+      "n_validation": 40,
+      "metric_normalization": "trace equals activation dimension",
+      "activation_normalization": "training mean and scalar mean L2 norm"
+    },
+    "4": {
+      "history": [
+        {
+          "iteration": 1,
+          "validation_mse": 0.27431841199528834,
+          "validation_balanced_accuracy": 0.9
+        },
+        {
+          "iteration": 2,
+          "validation_mse": 0.8723250862415789,
+          "validation_balanced_accuracy": 0.875
+        },
+        {
+          "iteration": 3,
+          "validation_mse": 0.8884726193363781,
+          "validation_balanced_accuracy": 0.875
+        }
+      ],
+      "selected_iteration": 1,
+      "n_train": 160,
+      "n_validation": 40,
+      "metric_normalization": "trace equals activation dimension",
+      "activation_normalization": "training mean and scalar mean L2 norm"
+    },
+    "5": {
+      "history": [
+        {
+          "iteration": 1,
+          "validation_mse": 0.26083828402138404,
+          "validation_balanced_accuracy": 0.9500000000000001
+        },
+        {
+          "iteration": 2,
+          "validation_mse": 0.8897139044756077,
+          "validation_balanced_accuracy": 0.9750000000000001
+        },
+        {
+          "iteration": 3,
+          "validation_mse": 0.8104503323526213,
+          "validation_balanced_accuracy": 0.925
+        }
+      ],
+      "selected_iteration": 1,
+      "n_train": 160,
+      "n_validation": 40,
+      "metric_normalization": "trace equals activation dimension",
+      "activation_normalization": "training mean and scalar mean L2 norm"
+    },
+    "6": {
+      "history": [
+        {
+          "iteration": 1,
+          "validation_mse": 0.2072381667658455,
+          "validation_balanced_accuracy": 0.9500000000000001
+        },
+        {
+          "iteration": 2,
+          "validation_mse": 0.8632923270648153,
+          "validation_balanced_accuracy": 0.9500000000000001
+        },
+        {
+          "iteration": 3,
+          "validation_mse": 0.9068622236832136,
+          "validation_balanced_accuracy": 0.9500000000000001
+        }
+      ],
+      "selected_iteration": 1,
+      "n_train": 160,
+      "n_validation": 40,
+      "metric_normalization": "trace equals activation dimension",
+      "activation_normalization": "training mean and scalar mean L2 norm"
+    },
+    "7": {
+      "history": [
+        {
+          "iteration": 1,
+          "validation_mse": 0.14973061624059453,
+          "validation_balanced_accuracy": 1.0
+        },
+        {
+          "iteration": 2,
+          "validation_mse": 0.8674475750230709,
+          "validation_balanced_accuracy": 1.0
+        },
+        {
+          "iteration": 3,
+          "validation_mse": 0.8342270536140627,
+          "validation_balanced_accuracy": 1.0
+        }
+      ],
+      "selected_iteration": 1,
+      "n_train": 160,
+      "n_validation": 40,
+      "metric_normalization": "trace equals activation dimension",
+      "activation_normalization": "training mean and scalar mean L2 norm"
+    },
+    "8": {
+      "history": [
+        {
+          "iteration": 1,
+          "validation_mse": 0.20317975578817915,
+          "validation_balanced_accuracy": 1.0
+        },
+        {
+          "iteration": 2,
+          "validation_mse": 0.8361855707309485,
+          "validation_balanced_accuracy": 1.0
+        },
+        {
+          "iteration": 3,
+          "validation_mse": 0.7906087711186152,
+          "validation_balanced_accuracy": 0.9750000000000001
+        }
+      ],
+      "selected_iteration": 1,
+      "n_train": 160,
+      "n_validation": 40,
+      "metric_normalization": "trace equals activation dimension",
+      "activation_normalization": "training mean and scalar mean L2 norm"
+    },
+    "9": {
+      "history": [
+        {
+          "iteration": 1,
+          "validation_mse": 0.24309008737942037,
+          "validation_balanced_accuracy": 0.9
+        },
+        {
+          "iteration": 2,
+          "validation_mse": 0.8415073028277735,
+          "validation_balanced_accuracy": 0.925
+        },
+        {
+          "iteration": 3,
+          "validation_mse": 0.7801983385586694,
+          "validation_balanced_accuracy": 0.925
+        }
+      ],
+      "selected_iteration": 1,
+      "n_train": 160,
+      "n_validation": 40,
+      "metric_normalization": "trace equals activation dimension",
+      "activation_normalization": "training mean and scalar mean L2 norm"
+    }
+  },
+  "preparation_seconds": 1.2878756206482649,
+  "model_sha256": "02c05dc3005e1fc3dd1a7b32761ee9bdc2590773e4a06dcfe330ed889bbbb5da"
+}

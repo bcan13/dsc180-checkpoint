@@ -1,5 +1,15 @@
 # Experiment notes
 
+## MNIST steering extension
+
+I ran six methods on DSMLP, with 1,000 images per method at three matching sampling seeds. Feature distance uses 2,000 test digits as the reference. The results are saved in `results/na_rfm_mnist/` and included in the final report.
+
+Across the three seeds, accuracy is 75.20% +/- 1.85 percentage points for noise alignment alone. Adding RFM raises this to 76.77% +/- 2.06, while CFG at w=2 reaches 99.37% +/- 0.21. Their feature distances are 182.13 +/- 3.29, 176.44 +/- 4.46, and 97.15 +/- 2.34, respectively. RFM alone reaches only 10.80% accuracy, with distance 402.88. In these runs, most of the steering improvement comes from noise alignment.
+
+Combined steering takes 5.862 ms/image, compared with 3.225 for CFG. Fitting the steering method takes 1.288 seconds and is separate from sampling time. These results use one trained model and one set of steering directions. They do not repeat the paper's benchmark setup, and the feature reference differs from the original experiment below.
+
+## Original checkpoint notes
+
 I ran the experiments on Colab and DSMLP and used Codex to analyze the saved outputs and draft these observations. The figures and tables are included in `report/checkpoint.pdf`. Generated output folders and checkpoints are not included in this submission; the README commands recreate them.
 
 ## CIFAR guidance

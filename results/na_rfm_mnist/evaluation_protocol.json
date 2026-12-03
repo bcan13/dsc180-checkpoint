@@ -1,0 +1,23 @@
+{
+  "model_sha256": "02c05dc3005e1fc3dd1a7b32761ee9bdc2590773e4a06dcfe330ed889bbbb5da",
+  "assets_sha256": "85b1ae92373a3a19944cba91d5a23278e3f3e7618540e5436905d53e0f28024c",
+  "n_eval": 1000,
+  "n_reference": 2000,
+  "steps": 32,
+  "batch": 64,
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "reference_seed": 456,
+  "reference_split": "MNIST test",
+  "na_strength": 1.0,
+  "rfm_strength": 0.1,
+  "amplification": 1.0,
+  "na_end": 1.0,
+  "rfm_low": 0.05,
+  "rfm_high": 1.5,
+  "device": "cuda",
+  "torch_version": "2.2.1+cu121"
+}

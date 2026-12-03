@@ -1,0 +1,24 @@
+{
+  "method": "cfg2",
+  "seed": 2027,
+  "n_images": 1000,
+  "accuracy": 0.9930000007152557,
+  "classifier_feature_fd": 99.39742585658314,
+  "sampling_seconds": 3.2089080531150103,
+  "seconds_per_image": 0.00320890805311501,
+  "nfe": 64,
+  "nearest_fit_pixel_median": 11.333134651184082,
+  "within_digit_pixel_variance": 0.14874261617660522,
+  "accuracy_per_class": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9300000071525574
+  ]
+}
